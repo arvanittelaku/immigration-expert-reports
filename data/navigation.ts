@@ -66,7 +66,8 @@ export const mobileNavGroups = [
       { label: "Network Directory", href: "/network" },
       { label: "How to Instruct", href: "/how-to-instruct" },
       { label: "Qualifications", href: "/qualifications" },
-      { label: "Fees", href: "/fees" },
+      // "/fees" redirects to /how-to-instruct, which is already listed above:
+      // { label: "Fees", href: "/fees" },
       { label: "Guides", href: "/guides" },
       { label: "Blog", href: "/blog" },
       { label: "Glossary", href: "/glossary" },

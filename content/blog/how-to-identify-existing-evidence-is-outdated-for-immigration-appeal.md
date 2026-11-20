@@ -1,4 +1,5 @@
 ---
+seoTitle: "When Country Evidence Is Too Outdated for an Appeal"
 title: "How to Identify When Existing Country Evidence Is Too Outdated for an Immigration Appeal"
 description: "How solicitors can review whether existing country evidence remains relevant for an immigration appeal, dates, developments, geography, and when newer material may assist."
 date: "2026-09-25"

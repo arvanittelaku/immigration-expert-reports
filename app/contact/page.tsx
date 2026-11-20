@@ -45,15 +45,13 @@ export default function ContactPage() {
           <ContactForm />
         </div>
         <p className="mt-10 text-sm text-muted">
+          {/* "/fees" redirects to /how-to-instruct, which covers funding and fees, so one link is enough. Previously:
+              Also see how to instruct (/how-to-instruct) and fees guidance (/fees). */}
           Also see{" "}
           <Link href="/how-to-instruct" className="text-signal hover:underline">
             how to instruct
-          </Link>{" "}
-          and{" "}
-          <Link href="/fees" className="text-signal hover:underline">
-            fees guidance
           </Link>
-          .
+          , including funding and fees.
         </p>
       </PageShell>
     </>

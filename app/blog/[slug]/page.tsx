@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitDescription, fitTitle } from "@/lib/fit";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CTASection } from "@/components/ui/CTASection";
@@ -18,7 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {};
 
   const base = createMetadata({
-    title: `${post.title} | ${SITE_NAME}`,
+    // createMetadata adds the brand when it fits (it was added here and again by the layout template).
+    title: post.seoTitle ?? post.title,
     description: post.description,
     path: `/blog/${post.slug}`,
   });

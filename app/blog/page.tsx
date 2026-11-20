@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 import { fallbackPhoto, sectionPhotos } from "@/lib/page-photos";
 
 export const metadata = createMetadata({
-  title: "Blog | Immigration Expert Reports",
+  title: "Immigration Expert Evidence Blog",
   description:
     "Articles for solicitors on reviewing outdated country evidence, immigration appeals, and instructing immigration expert reports.",
   path: "/blog",

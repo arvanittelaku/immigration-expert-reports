@@ -1,4 +1,5 @@
 ---
+seoTitle: "Distinguishing Factual Findings From Expert Opinion"
 title: "How to Distinguish Factual Findings From Expert Opinion in Immigration Expert Reports"
 description: "How legal representatives can tell factual information, source-based reporting and expert opinion apart when reviewing an immigration expert report."
 date: "2026-10-12"
